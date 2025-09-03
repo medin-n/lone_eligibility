@@ -1,5 +1,5 @@
 import express from 'express'
-import { ENV } from './env.js'
+import { ENV } from './config/env.js'
 import { router } from './routes.js'
 
 const app = express()

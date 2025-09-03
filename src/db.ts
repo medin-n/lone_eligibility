@@ -1,6 +1,6 @@
 import Database from 'better-sqlite3'
-import { ENV } from './env.js'
-import { LoanApplication } from './types.js'
+import { ENV } from './config/env.js'
+import { LoanApplication } from './types/types.js'
 
 const db = new Database(ENV.DB_PATH)
 

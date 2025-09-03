@@ -1,4 +1,4 @@
-import { ENV } from './env.js'
+import { ENV } from './config/env.js'
 
 // Mocked function for crime grade, first attempth was done with scraping the web page
 export const getCrimeGradeForAddress = async (address: string): Promise<string> => {

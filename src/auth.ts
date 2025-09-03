@@ -1,5 +1,5 @@
 import { Request, Response, NextFunction } from 'express'
-import { ENV } from './env.js'
+import { ENV } from './config/env.js'
 
 export const apiKeyAuth = (req: Request, res: Response, next: NextFunction) => {
   const key = req.header('x-api-key')

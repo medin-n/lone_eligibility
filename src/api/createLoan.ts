@@ -2,7 +2,7 @@ import { insertLoan } from '../db.js'
 import { evaluateEligibility } from '../eligibility.js'
 import { getCrimeGradeForAddress } from '../crimeAgent.js'
 import { v4 as uuidv4 } from 'uuid'
-import { LoanApplication, LoanApplicationRequest } from '../types.js'
+import { LoanApplication, LoanApplicationRequest } from '../types/types.js'
 import { z } from 'zod'
 
 const LoanBody = z.object({
